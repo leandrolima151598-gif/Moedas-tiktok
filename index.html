@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TikTok Coins - Clone</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Buy Coins - demo clone">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/TikTok_logo.svg" alt="TikTok logo" class="logo">
+        <strong>TikTok Coins</strong>
+      </div>
+      <nav class="nav">
+        <a href="#" class="nav-link">Home</a>
+        <a href="#" class="nav-link">Help</a>
+        <a href="#buy" class="btn primary">Buy Coins</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Buy Coins to send gifts</h1>
+        <p>Support your favorite creators by purchasing coins. Secure checkout and instant top-up.</p>
+
+        <div class="plans" id="buy">
+          <div class="plan">
+            <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=60" alt="coins" class="plan-img">
+            <h3>100 Coins</h3>
+            <p class="price">$0.99</p>
+            <a href="successful.html" class="btn primary">Pay Now</a>
+          </div>
+          <div class="plan">
+            <img src="https://images.unsplash.com/photo-1541661538399-57f3c98d7f80?auto=format&fit=crop&w=800&q=60" alt="coins" class="plan-img">
+            <h3>500 Coins</h3>
+            <p class="price">$4.99</p>
+            <a href="successful.html" class="btn primary">Pay Now</a>
+          </div>
+          <div class="plan">
+            <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=800&q=60" alt="coins" class="plan-img">
+            <h3>1000 Coins</h3>
+            <p class="price">$9.99</p>
+            <a href="successful.html" class="btn primary">Pay Now</a>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-right">
+        <div class="summary card">
+          <h4>Order Summary</h4>
+          <p id="summary-selected">Selected: 500 Coins — $4.99</p>
+          <a href="successful.html" class="btn primary">Proceed to Payment</a>
+        </div>
+
+        <div class="card info">
+          <h4>Note</h4>
+          <p>Images use online links. Replace with original assets to match 100%.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="why">
+      <h2>Why buy coins?</h2>
+      <p>Support creators, send gifts, and access exclusive experiences on TikTok.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 TikTok Coins Clone — Demo</p>
+    </div>
+  </footer>
+
+  <script>
+    // small script to change summary when clicking a plan (client side)
+    document.querySelectorAll('.plan .btn').forEach(function(btn, idx){
+      btn.addEventListener('click', function(e){
+        // default behavior is follow link to successful.html — keep it.
+      });
+    });
+  </script>
+</body>
+</html>
